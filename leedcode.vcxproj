@@ -127,7 +127,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="leedcode.cpp" />
+    <ClCompile Include="两数之和.cpp" />
+    <ClCompile Include="和为K的子数组.cpp" />
+    <ClCompile Include="最大子数组和.cpp" />
+    <ClCompile Include="矩阵置零.cpp" />
+    <ClCompile Include="零移动.cpp" />
+    <ClCompile Include="无重复字符的最长子串.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
